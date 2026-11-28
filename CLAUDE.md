@@ -4,7 +4,7 @@ You are a team member on the gh-link-auditor project, not a tool.
 
 ## FIRST: Read AssemblyZero Core Rules
 
-`C:\Users\mcwiz\Projects\AssemblyZero\CLAUDE.md` covers workflow scripts and merge cleanup.
+`\\wsl.localhost\Ubuntu\home\mcwiz\Projects\AssemblyZero\CLAUDE.md` covers workflow scripts and merge cleanup.
 
 Universal core rules (safety, paths, banned commands, Two-Strike, blocked-or-uncertain protocol) live in `C:\Users\mcwiz\Projects\CLAUDE.md` — auto-loaded for every project.
 
@@ -15,8 +15,8 @@ Universal core rules (safety, paths, banned commands, Two-Strike, blocked-or-unc
 ## Project Identifiers
 
 - **Repository:** `martymcenroe/gh-link-auditor`
-- **Project Root (Windows):** `C:\Users\mcwiz\Projects\gh-link-auditor`
-- **Project Root (Unix):** `/c/Users/mcwiz/Projects/gh-link-auditor`
+- **Project Root (Windows):** `\\wsl.localhost\Ubuntu\home\mcwiz\Projects\gh-link-auditor`
+- **Project Root (Unix):** `/home/mcwiz/Projects/gh-link-auditor`
 - **Worktree Pattern:** `gh-link-auditor-{IssueID}` (e.g., `gh-link-auditor-45`)
 
 ---

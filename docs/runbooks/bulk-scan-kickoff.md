@@ -13,7 +13,7 @@ One-time kickoff procedure for the unattended 7,500-repo Python doc scan (#218).
 Quick checks (~2 min):
 
 ```bash
-cd /c/Users/mcwiz/Projects/gh-link-auditor
+cd //wsl.localhost/Ubuntu/home/mcwiz/Projects/gh-link-auditor
 git checkout main && git pull --ff-only         # latest #218
 poetry install --quiet
 echo "$GITHUB_TOKEN" | head -c 12                # confirm token resolves; output should NOT be empty
@@ -28,7 +28,7 @@ If any step fails, stop here and fix before firing.
 Single command in your own terminal (NOT in Claude — Claude's bash backgrounds it differently and the run will outlive sessions):
 
 ```bash
-cd /c/Users/mcwiz/Projects/gh-link-auditor
+cd //wsl.localhost/Ubuntu/home/mcwiz/Projects/gh-link-auditor
 poetry run python -m gh_link_auditor.cli.main bulk-scan start --target 7500
 ```
 
