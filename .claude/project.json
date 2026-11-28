@@ -1,11 +1,11 @@
 {
   "variables": {
-    "PROJECT_ROOT": "//wsl.localhost/Ubuntu/home/mcwiz/Projects/gh-link-auditor",
+    "PROJECT_ROOT": "/home/mcwiz/Projects/gh-link-auditor",
     "PROJECT_ROOT_WINDOWS": "\\\\wsl.localhost\\Ubuntu\\home\\mcwiz\\Projects\\gh-link-auditor",
     "PROJECT_NAME": "gh-link-auditor",
     "GITHUB_REPO": "martymcenroe/gh-link-auditor",
-    "TOOLS_DIR": "//wsl.localhost/Ubuntu/home/mcwiz/Projects/gh-link-auditor/tools",
+    "TOOLS_DIR": "/home/mcwiz/Projects/gh-link-auditor/tools",
     "WORKTREE_PATTERN": "gh-link-auditor-{ID}"
   },
-  "inherit_from": "\\\\wsl.localhost\\Ubuntu\\home\\mcwiz\\Projects\\AssemblyZero"
+  "inherit_from": "/home/mcwiz/Projects/AssemblyZero"
 }
