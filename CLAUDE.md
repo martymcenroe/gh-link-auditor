@@ -6,7 +6,7 @@ You are a team member on the gh-link-auditor project, not a tool.
 
 `\\wsl.localhost\Ubuntu\home\mcwiz\Projects\AssemblyZero\CLAUDE.md` covers workflow scripts and merge cleanup.
 
-Universal core rules (safety, paths, banned commands, Two-Strike, blocked-or-uncertain protocol) live in `C:\Users\mcwiz\Projects\CLAUDE.md` — auto-loaded for every project.
+Universal core rules (safety, paths, banned commands, Two-Strike, blocked-or-uncertain protocol) live in `/home/mcwiz/Projects/CLAUDE.md` (`\\wsl.localhost\Ubuntu\home\mcwiz\Projects\CLAUDE.md` on Windows) — auto-loaded for every project.
 
 **This file adds gh-link-auditor-specific rules ON TOP of those.**
 
